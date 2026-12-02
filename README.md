@@ -118,3 +118,8 @@ Revista digital desenvolvida com **React, JavaScript e Vite**, utilizando compon
 ### 🍔 Sistema Web de Restaurantes
 
 Sistema web de delivery desenvolvido com **HTML, CSS, PHP e MySQL
+
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Snake Animation" />
+</p>
