@@ -121,5 +121,5 @@ Sistema web de delivery desenvolvido com **HTML, CSS, PHP e MySQL
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tobetosan2/snk/output/github-contribution-grid-snake.svg" alt="GitHub Snake Animation" />
+  <img src="https://raw.githubusercontent.com/tobetosan2/tobetosan2/output/github-contribution-grid-snake.svg" alt="Minha cobrinha de contribuições do GitHub" />
 </p>
